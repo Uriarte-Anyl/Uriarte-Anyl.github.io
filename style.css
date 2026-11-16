@@ -115,6 +115,10 @@
   color: rgb(34, 0, 255) !important;
 }
 
+.icon-link {
+  text-decoration: none;
+}
+
 /* ------------------------------------------------------------------ */
 
 /* CUSTOM UTIL */

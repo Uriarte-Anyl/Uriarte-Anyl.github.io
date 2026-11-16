@@ -1,6 +1,6 @@
 const portfolioData = [
   {
-    title: "Hello, abh (Assistive Bot for Habits)",
+    title: "Hello, ahb (Advisor for habits & behavior)",
     description:
       "Assistant AI that lives inside telegram, plans and gives advices about your habits.",
     hasLink: false,
@@ -9,7 +9,7 @@ const portfolioData = [
   },
 
   {
-    title: "Community Q&A/Freedom Wall",
+    title: "Community / freedom wall",
     description:
       "A platform that helps a community of student spread and ask valuable information.",
     hasLink: false,
@@ -18,7 +18,7 @@ const portfolioData = [
   },
 
   {
-    title: "Event Management Platform",
+    title: "Event management platform",
     description:
       "Final team project: organize, host, and attend events with maps, QR codes, and email.",
     hasLink: true,
@@ -27,7 +27,7 @@ const portfolioData = [
   },
 
   {
-    title: "Machine learning (image classification)",
+    title: "ML (image classification)",
     description:
       "Academic dog-vs-cat image classifier built with PyTorch, AdamW, and Matplotlib.",
     hasLink: true,
@@ -35,7 +35,7 @@ const portfolioData = [
     link: "https://github.com/Uriarte-Anyl/image-classification",
   },
   {
-    title: "Point of Sale Platform",
+    title: "Point of sale platform",
     description:
       "Academic project with live order totals and receipts. Menu generated from data.",
     hasLink: true,
@@ -43,7 +43,7 @@ const portfolioData = [
     link: "Course/ADET/A04/index.html",
   },
   {
-    title: "Scheduling System",
+    title: "Class scheduling system",
     description:
       "Web-based scheduling system for Almond Academy Foundation Inc.",
     hasLink: true,
