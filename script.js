@@ -1,17 +1,15 @@
 const portfolioData = [
   {
-    title: "Hello, ahb (Advisor for habits & behavior)",
-    description:
-      "Assistant AI that lives inside telegram, plans and gives advices about your habits.",
+    title: "Hello, ahb / AHB",
+    description: "Bot that gives advice on habits & behaviors.",
     hasLink: false,
     inDevelopment: true,
     link: "",
   },
 
   {
-    title: "Community / freedom wall",
-    description:
-      "A platform that helps a community of student spread and ask valuable information.",
+    title: "Community",
+    description: "Q&A threads for students & school orgs.",
     hasLink: false,
     inDevelopment: true,
     link: "",
@@ -19,33 +17,29 @@ const portfolioData = [
 
   {
     title: "Event management platform",
-    description:
-      "Final team project: organize, host, and attend events with maps, QR codes, and email.",
+    description: "Finals project; organize, manage, attend & email.",
     hasLink: true,
     inDevelopment: false,
     link: "https://github.com/pupstc-student-academic-works/adet-grp-7",
   },
 
   {
-    title: "ML (image classification)",
-    description:
-      "Academic dog-vs-cat image classifier built with PyTorch, AdamW, and Matplotlib.",
+    title: "Image classification",
+    description: "Summer project; PyTorch, AdamW, & Matplotlib.",
     hasLink: true,
     inDevelopment: false,
     link: "https://github.com/Uriarte-Anyl/image-classification",
   },
   {
     title: "Point of sale platform",
-    description:
-      "Academic project with live order totals and receipts. Menu generated from data.",
+    description: "Lab project; simple CRUD system about a coffee shop.",
     hasLink: true,
     inDevelopment: false,
     link: "Course/ADET/A04/index.html",
   },
   {
     title: "Class scheduling system",
-    description:
-      "Web-based scheduling system for Almond Academy Foundation Inc.",
+    description: "Web-based scheduling system for a private school.",
     hasLink: true,
     inDevelopment: false,
     link: "https://github.com/StackedFrogs/Easechedemy.com",
